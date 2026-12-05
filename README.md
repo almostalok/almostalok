@@ -1,6 +1,6 @@
 <!-- ============================================================
-ALMOSTALOK // PROFILE v7 (HUD / terminal)
-Dark HUD poster, one orange accent, 3D rotating bust. Everything visual is ./assets/profile.svg.
+ALMOSTALOK // PROFILE v8 (HUD, optimised)
+Dark HUD sheet, one orange accent, halftone bust that flips to ASCII. Light on the GPU: ~190 KB, 60 fps. Everything visual is ./assets/profile.svg.
 That file is rebuilt automatically from live GitHub data by
 .github/workflows/profile.yml  ->  scripts/build_profile.py
 ============================================================= -->
